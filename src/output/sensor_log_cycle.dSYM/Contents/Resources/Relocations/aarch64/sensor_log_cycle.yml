@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/vishalpandey/dsa_new_folder/src/output/sensor_log_cycle'
+relocations:     []
+...
